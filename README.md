@@ -1,6 +1,4 @@
-# DASS Assignment 1
-
-## E-Commerce Buy-Sell-Rent Web Application
+# E-Commerce Buy-Sell-Rent Web Application
 
 This project is a full-stack e-commerce web application developed as part of the Design and Analysis of Software Systems (DASS) course assignment. This platform is designed specifically for buying, selling, and renting items.
 
